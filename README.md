@@ -24,4 +24,8 @@ The MTA-STS policy for micaelpires.com mail, served at https://mta-sts.micaelpir
 
 ## License
 
-Private and proprietary to Sharadox (and, in each copy, the client it serves).
+The source is public to read and verify under the Sharadox Verifiable Source License, version 0.1.0:
+
+- `LICENCA.md`: the Portuguese original, which prevails.
+- `LICENSE.md`: the English translation.
+- `NOTICE.md`: the copyright notice.
