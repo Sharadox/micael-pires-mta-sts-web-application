@@ -1,7 +1,8 @@
 {
   "name": "@sharadox/micael-pires-mta-sts-web-application",
   "version": "0.1.0",
-  "description": "The template of every mail domain's MTA-STS policy application, served on mta-sts.<domain>.",
+  "description": "The MTA-STS policy for micaelpires.com mail, served on mta-sts.micaelpires.com.",
+  "license": "SEE LICENSE IN LICENCA.md",
   "private": true,
   "author": "Sharadox <contact@sharadox.com>",
   "type": "module",
