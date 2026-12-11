@@ -24,9 +24,9 @@
     "@sharadox/turborepo-configuration-web-library": "^0.1.4",
     "@sharadox/type-script-configuration-web-library": "^0.2.3",
     "@types/node": "^24.19.2",
-    "prettier": "^3.10.0",
-    "turbo": "^2.11.10",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.14",
     "typescript": "6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
