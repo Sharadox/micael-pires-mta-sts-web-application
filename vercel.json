@@ -16,6 +16,12 @@
   "redirects": [
     {
       "source": "/((?!\\.well-known/mta-sts\\.txt$).*)",
+      "has": [{ "type": "host", "value": "(?<branch>.+)\\.mta-sts\\.micaelpires\\.com" }],
+      "destination": "https://:branch.micaelpires.com",
+      "permanent": false
+    },
+    {
+      "source": "/((?!\\.well-known/mta-sts\\.txt$).*)",
       "destination": "https://micaelpires.com",
       "permanent": false
     }

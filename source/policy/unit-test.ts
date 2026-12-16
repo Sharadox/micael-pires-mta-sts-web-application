@@ -1,6 +1,6 @@
 import { describeMailPolicy } from "@sharadox/test-web-library/mail-policy-suite";
 
-// The policy and how Vercel serves it. `new-mail-policy` writes the domain; keep `mx` in step with its MX records.
+// The policy and how Vercel serves it. `mail-policy-create` writes the domain; keep `mx` in step with its MX records.
 describeMailPolicy({
   root: new URL("../../", import.meta.url),
   domain: "micaelpires.com",
