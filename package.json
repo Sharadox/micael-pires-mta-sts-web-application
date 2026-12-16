@@ -1,6 +1,6 @@
 {
   "name": "@sharadox/micael-pires-mta-sts-web-application",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The MTA-STS policy for micaelpires.com mail, served on mta-sts.micaelpires.com.",
   "license": "SEE LICENSE IN LICENSE.md",
   "private": true,
@@ -19,10 +19,10 @@
     "prepare": "turborepo-configuration node"
   },
   "devDependencies": {
-    "@sharadox/prettier-configuration-web-library": "^0.1.2",
-    "@sharadox/test-web-library": "0.10.0-development.73",
-    "@sharadox/turborepo-configuration-web-library": "^0.1.4",
-    "@sharadox/type-script-configuration-web-library": "^0.2.3",
+    "@sharadox/prettier-configuration-web-library": "^0.1.3",
+    "@sharadox/test-web-library": "^0.12.0",
+    "@sharadox/turborepo-configuration-web-library": "^0.1.5",
+    "@sharadox/type-script-configuration-web-library": "^0.2.4",
     "@types/node": "^24.19.2",
     "prettier": "^3.10.0",
     "turbo": "^2.11.10",
